@@ -34,7 +34,6 @@
   ],
   "research": "Open-source security research & coordinated vulnerability disclosure",
   "featured_project": "maphound — 100% local source map reconstructor & secret scanner",
-  "motto": "Break it ethically, automate the tedious parts, ship the fix."
 }
 ```
 
