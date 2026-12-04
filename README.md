@@ -46,15 +46,15 @@
 
 <table>
   <tr>
-    <td width="58%" valign="top">
+    <td width="60%" valign="top">
       <h3><a href="https://github.com/sezercixq/dom-sentinel">DOMSentinel</a></h3>
       <p>
         A strictly passive, read-only <strong>Chrome Manifest V3 security auditor</strong> for inspecting client-side <code>postMessage</code> hygiene, dangerous DOM sinks, third-party supply-chain integrity (SRI &amp; outdated libraries), and phishing indicators.
       </p>
       <ul>
-        <li><strong>Instant Auto-Scan &amp; SPA Support:</strong> Runs immediately at page load and automatically re-audits on <code>pushState</code> / <code>replaceState</code> / <code>popstate</code> route changes.</li>
+        <li><strong>Instant Auto-Scan &amp; SPA Support:</strong> Zero-lag scanning on page load, debounced <code>MutationObserver</code>, and automatic re-audits across History API SPA route transitions.</li>
         <li><strong>MV3 Dual-World Bridge:</strong> <code>MAIN</code>-world passive telemetry hook + <code>ISOLATED</code>-world analyzer pipeline with zero page disruption.</li>
-        <li><strong>Low-Noise Auditing &amp; Export:</strong> Explicit dynamic-script SRI allowlist, RFC 3492 Punycode decoding, cross-origin password form detection, and 1-click Markdown/JSON export.</li>
+        <li><strong>Low-Noise Auditing &amp; Reporting:</strong> Explicit dynamic-script SRI allowlist, RFC 3492 Punycode decoding, cross-origin password form detection, and one-click Markdown / JSON report export.</li>
       </ul>
       <p>
         <a href="https://github.com/sezercixq/dom-sentinel">
@@ -67,9 +67,9 @@
         <img src="https://img.shields.io/badge/Chrome%20Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Extension" />
       </p>
     </td>
-    <td width="42%" align="center" valign="middle">
+    <td width="40%" align="center" valign="middle">
       <a href="https://github.com/sezercixq/dom-sentinel">
-        <img src="https://raw.githubusercontent.com/sezercixq/dom-sentinel/main/assets/preview.png" alt="DOMSentinel UI Preview" width="280" />
+        <img src="https://raw.githubusercontent.com/sezercixq/dom-sentinel/main/assets/preview.png" alt="DOMSentinel Popup Preview" width="280" />
       </a>
     </td>
   </tr>
