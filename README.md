@@ -46,15 +46,15 @@
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="58%" valign="top">
       <h3><a href="https://github.com/sezercixq/dom-sentinel">DOMSentinel</a></h3>
       <p>
         A strictly passive, read-only <strong>Chrome Manifest V3 security auditor</strong> for inspecting client-side <code>postMessage</code> hygiene, dangerous DOM sinks, third-party supply-chain integrity (SRI &amp; outdated libraries), and phishing indicators.
       </p>
       <ul>
+        <li><strong>Instant Auto-Scan &amp; SPA Support:</strong> Runs immediately at page load and automatically re-audits on <code>pushState</code> / <code>replaceState</code> / <code>popstate</code> route changes.</li>
         <li><strong>MV3 Dual-World Bridge:</strong> <code>MAIN</code>-world passive telemetry hook + <code>ISOLATED</code>-world analyzer pipeline with zero page disruption.</li>
-        <li><strong>Low-Noise Auditing:</strong> Explicit allowlist for dynamic tag managers/analytics, RFC 3492 Punycode decoding, and cross-origin password form detection.</li>
-        <li><strong>Audit Reporting:</strong> One-click Markdown (<code>.md</code>) and JSON (<code>.json</code>) report export for GitHub issues and pentest workflows.</li>
+        <li><strong>Low-Noise Auditing &amp; Export:</strong> Explicit dynamic-script SRI allowlist, RFC 3492 Punycode decoding, cross-origin password form detection, and 1-click Markdown/JSON export.</li>
       </ul>
       <p>
         <a href="https://github.com/sezercixq/dom-sentinel">
@@ -67,7 +67,14 @@
         <img src="https://img.shields.io/badge/Chrome%20Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Extension" />
       </p>
     </td>
-    <td width="50%" valign="top">
+    <td width="42%" align="center" valign="middle">
+      <a href="https://github.com/sezercixq/dom-sentinel">
+        <img src="https://raw.githubusercontent.com/sezercixq/dom-sentinel/main/assets/preview.png" alt="DOMSentinel UI Preview" width="280" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3><a href="https://github.com/sezercixq/maphound">MapHound</a></h3>
       <p>
         A <strong>100% local Chrome extension</strong> that automatically detects and reconstructs exposed JavaScript source maps (<code>.js.map</code>) and hunts for leaked secrets, API keys, and sensitive tokens across frontend bundles — with zero external telemetry.
