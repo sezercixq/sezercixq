@@ -34,8 +34,8 @@
     "Security Automation"
   ],
   "featured_tools": [
-    "dom-sentinel — Passive Chrome MV3 postMessage, DOM sink & SRI supply-chain auditor",
-    "maphound — 100% local source map reconstructor & secret scanner"
+    "maphound — 100% local source map reconstructor, secret hunter & AI-ready security workbench",
+    "dom-sentinel — Passive Chrome MV3 postMessage, DOM sink & SRI supply-chain auditor"
   ]
 }
 ```
@@ -46,42 +46,17 @@
 
 <table>
   <tr>
-    <td width="60%" valign="top">
-      <h3><a href="https://github.com/sezercixq/dom-sentinel">DOMSentinel</a></h3>
-      <p>
-        A strictly passive, read-only <strong>Chrome Manifest V3 security auditor</strong> for inspecting client-side <code>postMessage</code> hygiene, dangerous DOM sinks, third-party supply-chain integrity (SRI &amp; outdated libraries), and phishing indicators.
-      </p>
-      <ul>
-        <li><strong>Instant Auto-Scan &amp; SPA Support:</strong> Zero-lag scanning on page load, debounced <code>MutationObserver</code>, and automatic re-audits across History API SPA route transitions.</li>
-        <li><strong>MV3 Dual-World Bridge:</strong> <code>MAIN</code>-world passive telemetry hook + <code>ISOLATED</code>-world analyzer pipeline with zero page disruption.</li>
-        <li><strong>Low-Noise Auditing &amp; Reporting:</strong> Explicit dynamic-script SRI allowlist, RFC 3492 Punycode decoding, cross-origin password form detection, and one-click Markdown / JSON report export.</li>
-      </ul>
-      <p>
-        <a href="https://github.com/sezercixq/dom-sentinel">
-          <img src="https://img.shields.io/github/stars/sezercixq/dom-sentinel?style=for-the-badge&logo=github&color=00F5D4&labelColor=1A1B26" alt="DOMSentinel stars" />
-        </a>
-        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
-        <img src="https://img.shields.io/badge/Manifest%20V3-00F5D4?style=for-the-badge&logo=googlechrome&logoColor=0D1117" alt="Manifest V3" />
-        <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-        <img src="https://img.shields.io/badge/AppSec-7AA2F7?style=for-the-badge&logo=owasp&logoColor=white" alt="AppSec" />
-        <img src="https://img.shields.io/badge/Chrome%20Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Extension" />
-      </p>
-    </td>
-    <td width="40%" align="center" valign="middle">
-      <a href="https://github.com/sezercixq/dom-sentinel">
-        <img src="https://raw.githubusercontent.com/sezercixq/dom-sentinel/main/assets/preview.png" alt="DOMSentinel Popup Preview" width="280" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
+    <td width="56%" valign="top">
       <h3><a href="https://github.com/sezercixq/maphound">MapHound</a></h3>
       <p>
-        A <strong>100% local Chrome extension</strong> that automatically detects and reconstructs exposed JavaScript source maps (<code>.js.map</code>) and hunts for leaked secrets, API keys, and sensitive tokens across frontend bundles — with zero external telemetry.
+        A <strong>100% local, zero-telemetry Chrome Manifest V3 security workbench</strong> that automatically discovers exposed production source maps (<code>.js.map</code>), reconstructs original frontend source trees, hunts leaked secrets, and audits client-side code directly in your browser.
       </p>
       <ul>
-        <li><strong>Automated Source Recovery:</strong> Reconstructs original frontend source trees directly from exposed production source maps.</li>
-        <li><strong>Local Secret Hunting:</strong> Pattern-based credential &amp; token detection running completely client-side for AppSec and offensive security triage.</li>
+        <li><strong>100% Local &amp; Zero Telemetry:</strong> All parsing, reconstruction, and scanning execute strictly client-side — nothing ever leaves your machine.</li>
+        <li><strong>Automated Source Map Recovery:</strong> Detects exposed <code>.js.map</code> files in production and rebuilds clean, browsable original source trees.</li>
+        <li><strong>Integrated Secret Hunting:</strong> High-signal detection of leaked API keys, tokens, and hardcoded credentials across frontend bundles.</li>
+        <li><strong>DOM &amp; <code>postMessage</code> Analysis:</strong> Surfaces unsafe DOM sinks, <code>postMessage</code> handlers, and client-side security flaws during live auditing.</li>
+        <li><strong>One-Click AI-Ready Export:</strong> Generates a structured <code>CONTEXT_BUNDLE.md</code> context package in one click for rapid triage and assisted code review.</li>
       </ul>
       <p>
         <a href="https://github.com/sezercixq/maphound">
@@ -92,6 +67,33 @@
         <img src="https://img.shields.io/badge/AppSec-7AA2F7?style=for-the-badge&logo=owasp&logoColor=white" alt="AppSec" />
         <img src="https://img.shields.io/badge/Chrome%20Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Extension" />
         <img src="https://img.shields.io/badge/100%25%20Local-00C853?style=for-the-badge&logo=shield&logoColor=white" alt="100% Local" />
+      </p>
+    </td>
+    <td width="44%" align="center" valign="middle">
+      <a href="https://github.com/sezercixq/maphound">
+        <img src="https://raw.githubusercontent.com/sezercixq/maphound/main/docs/assets/maphound-preview.png" alt="MapHound UI Preview" width="380" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/sezercixq/dom-sentinel">DOMSentinel</a></h3>
+      <p>
+        A lightweight, passive <strong>Chrome Manifest V3 security auditor</strong> for monitoring client-side <code>postMessage</code> hygiene, third-party SRI integrity, and phishing indicators in real time.
+      </p>
+      <ul>
+        <li><strong>Dual-World Passive Auditing:</strong> Runs an instant auto-scan across page loads and SPA route transitions via MV3 <code>MAIN</code> + <code>ISOLATED</code> worlds.</li>
+        <li><strong>Supply-Chain &amp; Phishing Checks:</strong> Flags missing SRI attributes, outdated global libraries, Punycode domains, and cross-origin password forms with Markdown/JSON export.</li>
+      </ul>
+      <p>
+        <a href="https://github.com/sezercixq/dom-sentinel">
+          <img src="https://img.shields.io/github/stars/sezercixq/dom-sentinel?style=for-the-badge&logo=github&color=00F5D4&labelColor=1A1B26" alt="DOMSentinel stars" />
+        </a>
+        <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+        <img src="https://img.shields.io/badge/Manifest%20V3-00F5D4?style=for-the-badge&logo=googlechrome&logoColor=0D1117" alt="Manifest V3" />
+        <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+        <img src="https://img.shields.io/badge/AppSec-7AA2F7?style=for-the-badge&logo=owasp&logoColor=white" alt="AppSec" />
+        <img src="https://img.shields.io/badge/Chrome%20Extension-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Chrome Extension" />
       </p>
     </td>
   </tr>
